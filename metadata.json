@@ -1,0 +1,6 @@
+{
+  "name": "Dental Clinic & Appointment Booking",
+  "description": "Modern, professional dental clinic website with interactive online appointment booking, doctor profile, patient reviews, and staff admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
